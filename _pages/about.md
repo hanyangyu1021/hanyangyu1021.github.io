@@ -22,10 +22,14 @@ redirect_from:
 
 🤔 My research interests include Embodied AI and Generative AI.
 
-🙋‍♂️ If you are seeking any form of <strong>academic cooperation</strong>, please feel free to email me at <a href="hyubq@connect.ust.hk">hyubq@connect.ust.hk</a>.
+🙋‍♂️ If you are seeking any form of <strong>academic cooperation</strong>, please feel free to email me at <a href="mailto:hyubq@connect.ust.hk">hyubq@connect.ust.hk</a>.
 
 🎓 I graduated from <strong>Nanjing University with a B.S. degree in Electronic Science and Engineering</strong>.
 I had an internship at the <strong>CITE LAB, Nanjing University</strong>, supervised by Prof. <strong><a href="https://scholar.google.com/citations?user=8hZIngIAAAAJ&amp;hl=en">Xun Cao</a></strong> and Prof. <strong><a href="https://cite.nju.edu.cn/People/Faculty/20220722/i226168.html">Shen Qiu</a></strong>
+
+<div style="margin: 1.25rem 0 1.75rem; padding: 0.9rem 1.15rem; background: #f0f5ff; border: 1px solid #d6e4ff; border-left: 4px solid #224b8d; border-radius: 8px; box-shadow: 0 2px 6px rgba(34, 75, 141, .06);">
+  🚀 <strong>Actively seeking research internship opportunities</strong> in <strong>VLM pre-training</strong>, <strong>VLM post-training &amp; RL for robotics</strong>, and <strong>Robot-Use Agents (RUA)</strong>. Feel free to reach out via <a href="mailto:hyubq@connect.ust.hk">email</a>!
+</div>
 
 # Industry Experience
 <div style="display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; margin: 1rem 0 2rem;">
