@@ -55,6 +55,65 @@ I had an internship at the <strong>CITE LAB, Nanjing University</strong>, superv
  
 
 # Publications
+<!-- Steer-S1 -->
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">Under Review</div>
+      <video autoplay muted loop playsinline preload="metadata" width="100%"
+             poster="https://hanyangyu1021.github.io/Steer-S1/assets/videos/real/ttt-win.webp?v=14"
+             style="aspect-ratio: 16 / 9; object-fit: cover; background: #0f172a;"
+             onloadedmetadata="this.playbackRate = 4;">
+        <source src="https://hanyangyu1021.github.io/Steer-S1/assets/videos/real/ttt-win.mp4?v=14" type="video/mp4">
+        Your browser does not support embedded videos.
+      </video>
+    </div>
+  </div>
+<div class="paper-box-text">
+
+<h1 style="font-weight: bold">
+  <a href="https://hanyangyu1021.github.io/Steer-S1/" target="_blank">
+    Steer-S1: Scaling World-Action Models via Steerability Pretraining
+  </a>
+</h1>
+
+<p>
+  <strong><a href="https://hanyangyu1021.github.io/"><font color="#fc8803">Hanyang Yu</font></a></strong>,
+  <a href="https://hetolin.github.io/">Haitao Lin†</a>,
+  <a href="https://qijinshe.github.io/">Qijin She</a>,
+  Wun Lam Yeung,
+  <a href="https://rainyrobo.github.io/">Yu Liu</a>,
+  Yutong Wang,
+  <a href="https://eckertzhang.github.io/">Jingbo Zhang</a>,
+  Zeyu Huang,
+  <a href="https://cghezhang.github.io/">He Zhang</a>,
+  <a href="https://www.zemingli.com/">Zeming Li</a>,
+  <a href="https://ece.hkust.edu.hk/pingtan">Ping Tan†</a>
+</p>
+
+  <p style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px;">
+    <a href="https://hanyangyu1021.github.io/Steer-S1/">
+      <img src="https://img.shields.io/badge/Project-Page-4C8BF5?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Project Page" />
+    </a>
+    <a href="https://github.com/hanyangyu1021/Steer-S1">
+      <img src="https://img.shields.io/github/stars/hanyangyu1021/Steer-S1?label=stars&amp;logo=github&amp;color=brightgreen&amp;style=flat-square" alt="GitHub Repo Stars" />
+    </a>
+    <a href="https://arxiv.org/abs/2612.15277">
+      <img src="https://img.shields.io/badge/arXiv-2612.15277-b31b1b.svg?style=flat-square" alt="arXiv" />
+    </a>
+    <a href="https://www.modelscope.ai/models/hanyangyu1021/Steer-S1-ckpt">
+      <img src="https://img.shields.io/badge/Models-ModelScope-624AFF?style=flat-square" alt="Models" />
+    </a>
+    <a href="https://youtu.be/6qsdo36M62k">
+      <img src="https://img.shields.io/badge/Demo-Video-FF0000?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="Demo Video" />
+    </a>
+  </p>
+
+  - Steer-S1 pretrains a steerable World-Action Model on 6.5K hours of SteerData with Guidance Progress Modeling, unifying frontier VLM reasoning (System 2) and fast motor control (System 1) via unified language, box, and 2D trajectory guidance.
+  </div>
+</div>
+
+
 <!-- GeniWorld -->
 <div class='paper-box'>
   <div class='paper-box-image'>
