@@ -45,6 +45,7 @@ I had an internship at the <strong>CITE LAB, Nanjing University</strong>, superv
 </div>
 
 # News
+- *2026.12*: &nbsp; 🎉 Two papers are accepted by ICLR 2027!
 - *2026.09*: &nbsp; 🎉 One paper is accepted by CoRL 2026!
 - *2026.06*: &nbsp; 🎉 One paper is accepted by RSS 2026!
 - *2024.06*: &nbsp; 🎉 I was awarded as Outstanding Graduate of Nanjing Universtiy.
@@ -264,7 +265,7 @@ I had an internship at the <strong>CITE LAB, Nanjing University</strong>, superv
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div>
-      <div class="badge">Under Review</div>
+      <div class="badge">ICLR 2027</div>
       <img src="images/matchingpolicy.png" alt="MatchingPolicy" width="100%">
     </div>
   </div>
